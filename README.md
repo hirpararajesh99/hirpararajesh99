@@ -1,6 +1,7 @@
 # Hi, I’m Rajesh Hirpara 👋
 
 ### Senior .NET Developer · Backend Engineer · AI Integration
+[![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/hirpararajesh99/badge.svg)](https://hub.xerj.org/contributors/hirpararajesh99)
 
 I build enterprise and SaaS web applications, REST APIs, and workflow automation with C#, ASP.NET MVC, ASP.NET Core, SQL Server, and Azure. My experience spans HR platforms, real-time messaging, ERP systems, and international client projects.
 
